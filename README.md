@@ -15,7 +15,15 @@ Developer Life Simulator is a life simulation game where you experience the ever
 
 Start with a simple home and computer. Manage your daily needs, explore the world, purchase equipment, upgrade your setup, and build your career as a developer.
 
-🌍 Game World
+📸 Screenshots
+
+<p align="center">
+  <img src="screenshots/screenshot-1.png" width="48%" alt="Screenshot 1" />
+  <img src="screenshots/screenshot-2.png" width="48%" alt="Screenshot 2" />
+</p><p align="center">
+  <img src="screenshots/screenshot-3.png" width="48%" alt="Screenshot 3" />
+  <img src="screenshots/screenshot-4.png" width="48%" alt="Screenshot 4" />
+</p>🌍 Game World
 
 - 🏠 Personal home and interactive environment
 - 🏙️ Explore the game world
@@ -39,7 +47,7 @@ Start with a simple home and computer. Manage your daily needs, explore the worl
   &nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="48" height="48" alt="JavaScript" />
   &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/css3/1572B6" width="48" height="48" alt="CSS3" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="48" height="48" alt="CSS3" />
 </p><p align="center">
   HTML5 · JavaScript · CSS3
 </p>---
